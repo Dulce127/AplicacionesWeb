@@ -1,0 +1,36 @@
+.button {
+  margin: 10px;
+  border-radius: 5px;
+  border: none;
+  height: 30px;
+  min-width: 50px;
+  cursor: pointer;
+}
+
+.primary {
+  background-color: #fffd88;
+  color: #343434;
+}
+
+.primary:hover {
+  background-color: #fffc52;
+}
+
+.secondary {
+  background-color: #ffffff;
+  color: #343434;
+  padding: 10px 20px;
+}
+
+.secondary:hover {
+  background-color: #fbffdb;
+}
+
+.button.danger {
+  background-color: #ffa595;
+  color: white;
+}
+
+.button.danger:hover {
+  background-color: #ff8c7d;
+}
